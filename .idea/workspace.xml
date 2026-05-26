@@ -6,7 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="6363c3da-3936-4c3b-a953-150f780d5a76" name="Changes" comment="Презентация">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DR/защита.pptx" beforeDir="false" afterPath="$PROJECT_DIR$/DR/защита.pptx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DP/main/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/DP/main/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DP/main/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/DP/main/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -389,7 +390,15 @@
       <option name="project" value="LOCAL" />
       <updated>1777452203582</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="Презентация">
+      <option name="closed" value="true" />
+      <created>1778569446442</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1778569446442</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
